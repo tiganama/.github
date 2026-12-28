@@ -32,7 +32,9 @@ Our story is based on official data. We collect public threat data four times a 
 
 
 Briefings, the database and the public tools are free and need no account.
+
 Download our product kits :
+
 | [English](https://tiganama.com/product-kit/Tiganama-EN.pdf) | [Bahasa Indonesia](https://tiganama.com/product-kit/Tiganama-ID.pdf) | [Japanese](https://tiganama.com/product-kit/Tiganama-JP.pdf) |
 
 ## See what to fix first
