@@ -73,7 +73,7 @@ Pro members can use the same data as JSON through the Tiganama API, or give it t
 
 ## Lab
 
-Tiganama Lab is our creative tech lab. We build open source tools there, starting with problems we meet in our own work.
+Tiganama Lab is our "what's next" development workshop where we build tools that usually starts with problems we meet in our own work. We open-sourced some of these tools.
 
 ### [Moceg](https://github.com/tiganama/moceg)
 
