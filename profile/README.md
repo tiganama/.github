@@ -16,11 +16,13 @@
   <a href="#lab">Lab</a>
 </p>
 
-Tiganama tells you which security flaws attackers are using, whether they affect the technology you run, and what to fix first. It is written for the people who have to act on the answer, including those who don't work in security.
+The cyber landscape is full of technical signals, but signals alone don't tell the whole story.
 
-We collect public threat data four times a day from sources such as CISA, NVD, FIRST and JPCERT/CC, and explain it in **English, Bahasa Indonesia and Japanese**.
+Tiganama was built to tell you the story. Tell you which security flaws attackers are using, whether they affect the technology you run, and what to fix first. It is written for the people who have to act on the answer, including those who don't work in security.
 
-| | What you get |
+Our story is based on official data. We collect public threat data four times a day from sources such as CISA, NVD, FIRST and JPCERT/CC, and explain it in **English, Bahasa Indonesia and Japanese**.
+
+| | OUR PLATFORM |
 |---|---|
 | [**Briefings**](https://tiganama.com/briefings) | New threats explained in a few minutes, with sources. Written by AI, with every CVE ID, number and date checked against the source data. |
 | [**Database**](https://tiganama.com/database) | Every published CVE, in plain language |
