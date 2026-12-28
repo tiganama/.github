@@ -18,7 +18,7 @@
 
 The cyber landscape is full of technical signals, but signals alone don't tell the whole story.
 
-Tiganama was built to tell you the story. Tell you which security flaws attackers are using, whether they affect the technology you run, and what to fix first. It is written for the people who have to act on the answer, including those who don't work in security.
+We build Tiganama to tell you that story: which security flaws attackers are using, whether they affect the technology you run, and what to fix first. It is written for the people who have to act on the answer, including those who don't work in security.
 
 Our story is based on official data. We collect public threat data four times a day from sources such as CISA, NVD, FIRST and JPCERT/CC, and explain it in **English, Bahasa Indonesia and Japanese**.
 
